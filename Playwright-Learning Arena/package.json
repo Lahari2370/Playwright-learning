@@ -1,0 +1,21 @@
+{
+  "name": "playwright-learning",
+  "version": "1.0.0",
+  "description": "",
+  "main": "first.js",
+
+
+  "scripts": {
+    "test": "playwright test --browser=chromium --headed"
+  },
+
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "typescript": "^7.0.2"
+  }
+}

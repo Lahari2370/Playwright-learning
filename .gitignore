@@ -10,3 +10,28 @@ test-results/
 
 __pycache__/
 *.pyc
+
+# Automation generated files
+Automation/.metadata/
+Automation/PCAutomationLatest/.settings/
+Automation/PCAutomationLatest/bin/
+Automation/PCAutomationLatest/target/
+Automation/PCAutomationLatest/reports/
+Automation/PCAutomationLatest/*Reports/
+Automation/PCAutomationLatest/test-output/
+
+# Playwright Arena generated files
+Playwright-Learning Arena/node_modules/
+Playwright-Learning Arena/.idea/
+Playwright-Learning Arena/test-results/
+Playwright-Learning Arena/playwright-report/
+Playwright-Learning Arena/playwright/.cache/
+Playwright-Learning Arena/playwright/.auth/
+
+# TypeScript generated files
+*.js.map
+*.d.ts
+
+
+Playwright-Learning Arena/first.js
+Playwright-Learning Arena/first.d.ts.map
