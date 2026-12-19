@@ -1,0 +1,9 @@
+node_modules/
+.idea/
+allure-report/
+my-allure-results/
+playwright-report/
+test-results/
+.env
+.env.*
+!.env.example
