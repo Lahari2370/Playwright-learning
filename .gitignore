@@ -35,3 +35,20 @@ Playwright-Learning Arena/playwright/.auth/
 
 Playwright-Learning Arena/first.js
 Playwright-Learning Arena/first.d.ts.map
+
+# Ignore generated files at every project level
+**/.settings/
+**/bin/
+**/target/
+**/reports/
+**/*Reports/
+**/test-output/
+**/.classpath
+**/.project
+
+# TestNG output folders at any nesting level
+**/src/test-output/
+
+# Generated automation screenshots
+**/FAILED_STEP_*.png
+**/test-output/
